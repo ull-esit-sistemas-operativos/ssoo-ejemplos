@@ -1,6 +1,6 @@
 # Ejemplos de las clases de Sistemas Operativos
 
-En los [apuntes de la asignatura](https://ull-esit-sistemas-operativos.github.io/ssoo-apuntes/so2425/) y durante las clases de Sistemas Operativos del Grado en Ingeniería Informática, solemos hacer referencia a algunos programas de ejemplo que usamos para ilustrar lo explicado.
+En los [apuntes de la asignatura](https://ssoo.webs.ull.es/) y durante las clases de Sistemas Operativos del Grado en Ingeniería Informática, solemos hacer referencia a algunos programas de ejemplo que usamos para ilustrar lo explicado.
 Este proyecto es una recopilación de dichos programas.
 
 **Tabla de contenidos**
